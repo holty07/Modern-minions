@@ -3,6 +3,7 @@ package com.holty07.modernminions;
 import com.holty07.modernminions.config.ModConfig;
 import com.holty07.modernminions.entity.MinionEntity;
 import com.holty07.modernminions.entity.ModEntities;
+import com.holty07.modernminions.item.ModItems;
 import com.holty07.modernminions.network.SummonMinionPayload;
 import com.holty07.modernminions.network.SummonMinionPayloadHandler;
 import com.mojang.logging.LogUtils;
@@ -23,6 +24,7 @@ public class ModernMinions {
 
     public ModernMinions(IEventBus modEventBus, ModContainer modContainer) {
         ModEntities.ENTITY_TYPES.register(modEventBus);
+        ModItems.ITEMS.register(modEventBus);
 
         modEventBus.addListener(this::registerPayloads);
         modEventBus.addListener(this::registerAttributes);

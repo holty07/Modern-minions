@@ -1,6 +1,16 @@
 {
   "key.modernminions.summon_minion": "Summon Minion",
   "key.categories.modernminions": "Modern Minions",
+
   "entity.modernminions.minion": "Minion",
-  "message.modernminions.max_minions_reached": "You already have the maximum number of minions active (%s)."
+
+  "item.modernminions.minion_staff": "Minion Staff",
+
+  "mode.modernminions.fight": "Fight",
+  "mode.modernminions.chop": "Chop",
+  "mode.modernminions.mine": "Mine",
+
+  "message.modernminions.max_minions_reached": "You already have the maximum number of minions active (%s).",
+  "message.modernminions.no_minions": "You have no active minions.",
+  "message.modernminions.mode_changed": "Minion mode: %s"
 }
