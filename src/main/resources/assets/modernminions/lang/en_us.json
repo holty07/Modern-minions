@@ -1,0 +1,6 @@
+{
+  "key.modernminions.summon_minion": "Summon Minion",
+  "key.categories.modernminions": "Modern Minions",
+  "entity.modernminions.minion": "Minion",
+  "message.modernminions.max_minions_reached": "You already have the maximum number of minions active (%s)."
+}
