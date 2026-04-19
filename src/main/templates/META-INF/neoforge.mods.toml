@@ -1,0 +1,34 @@
+# neoforge.mods.toml - mod metadata for NeoForge
+# See: https://docs.neoforged.net/docs/gettingstarted/modfiles/
+
+license="${mod_license}"
+#issueTrackerURL="https://github.com/holty07/Modern-minions/issues"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+#displayURL="https://github.com/holty07/Modern-minions"
+#logoFile="modernminions.png"
+#authors="holty07"
+#credits=""
+description='''
+Modern Minions - a Minecraft mod built with NeoForge.
+'''
+
+#[[mixins]]
+#config="${mod_id}.mixins.json"
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
