@@ -10,7 +10,14 @@
   "mode.modernminions.chop": "Chop",
   "mode.modernminions.mine": "Mine",
 
+  "shape.modernminions.strip": "Strip",
+  "shape.modernminions.down": "Down",
+  "shape.modernminions.escape": "Escape",
+  "shape.modernminions.smart": "Smart",
+
   "message.modernminions.max_minions_reached": "You already have the maximum number of minions active (%s).",
   "message.modernminions.no_minions": "You have no active minions.",
-  "message.modernminions.mode_changed": "Minion mode: %s"
+  "message.modernminions.mode_changed": "Minion mode: %s",
+  "message.modernminions.shape_changed": "Mining shape: %s",
+  "message.modernminions.storage_set": "Storage target set for all minions."
 }
